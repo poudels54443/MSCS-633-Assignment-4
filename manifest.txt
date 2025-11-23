@@ -1,0 +1,49 @@
+Project: Hands-On Assignment 4 – Use Unsupervised Deep Learning Algorithm to Detect Fraud with PyOD
+Author: Safal Poudel
+Course: MSCS 633 - Advanced Artificial Intelligence
+Instructor: Prof. Ulrich Vouama
+
+Files Included
+-------------
+1. fraud_autoencoder_pyod.py
+   - Main Python script.
+   - Loads the Kaggle Credit Card Fraud Detection dataset (creditcard.csv).
+   - Preprocesses data (standardization, stratified train/test split).
+   - Trains an AutoEncoder model from PyOD.
+   - Evaluates the model (confusion matrix, classification report, precision, recall, F1, ROC-AUC).
+   - Saves test predictions to fraud_detection_results.csv.
+   - Saves anomaly score distribution plot to score_distribution.png.
+
+2. creditcard.csv
+   - Anonymized credit card transactions dataset from Kaggle.
+   - Not included in the public GitHub repository if license restricts redistribution.
+   - Place this file in the same directory as fraud_autoencoder_pyod.py before running.
+
+4. score_distribution.png (generated at runtime)
+   - Histogram of AutoEncoder anomaly scores for normal vs fraud samples.
+
+Environment and Dependencies
+----------------------------
+- Python 3.10+ (tested in Google Colab)
+- Required libraries:
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - pyod (version 2.0.5)
+
+To install dependencies locally:
+
+    pip install numpy pandas scikit-learn matplotlib pyod
+
+How to Run
+----------
+1. Ensure creditcard.csv is in the same folder as fraud_auto_encoder.py.
+2. Run the script:
+
+    python fraud_autoencoder_pyod.py
+
+3. The script will:
+   - Print the confusion matrix and classification report.
+   - Print precision, recall, F1, and ROC-AUC for the fraud class.
+   - Generate score_distribution.png.
